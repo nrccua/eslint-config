@@ -1,3 +1,9 @@
+## [4.0.9](https://github.com/nrccua/eslint-config/compare/v4.0.8...v4.0.9) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump the commitlint group with 2 updates ([#132](https://github.com/nrccua/eslint-config/issues/132)) ([3224130](https://github.com/nrccua/eslint-config/commit/3224130aec54ea50fbff3a4ea949f26df972d790))
+
 ## [4.0.8](https://github.com/nrccua/eslint-config/compare/v4.0.7...v4.0.8) (2026-12-14)
 
 ### Bug Fixes
