@@ -48,7 +48,7 @@ The commit message may also be in the form of git's standard merge commit format
 
 To configure [ESLint](https://eslint.org/), add the following to your
 `eslint.config.js` and `package.json` files. This package supports ESLint 10's
-flat config system. This repository develops and validates the config on Node 24.
+flat config system. This repository develops and validates the config on Node 26.
 
 Five upstream packages still declare peer ranges that exclude ESLint 10:
 Airbnb, Airbnb Base, Import, React, and JSX accessibility. Their original

@@ -6,7 +6,7 @@ The CLI upgrade crosses a pre-1.0 minor boundary and must be treated as a
 potentially breaking tooling upgrade:
 
 - Node 20 support is removed; the CLI now requires Node 22 or newer. This
-  repository uses Node 24 in `.nvmrc` and CI.
+  repository uses Node 26 in `.nvmrc` and CI.
 - MarkdownLint 0.41 removes handling of inline directive syntax and revises
   several checks, including MD022, MD028, MD035, MD042, MD051, and MD060.
   Existing Markdown can receive different diagnostics. Run the Markdown check
@@ -67,7 +67,7 @@ v4's existing ESLint 10 flat-config requirements.
 
 ## Validation
 
-Use Node 24 and run:
+Use Node 26 and run:
 
 ```sh
 npm ci --ignore-scripts
