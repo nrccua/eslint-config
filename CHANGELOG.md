@@ -1,3 +1,9 @@
+## [4.0.14](https://github.com/nrccua/eslint-config/compare/v4.0.13...v4.0.14) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump @stylistic/eslint-plugin from 5.10.0 to 6.1.0 ([#135](https://github.com/nrccua/eslint-config/issues/135)) ([906c4d2](https://github.com/nrccua/eslint-config/commit/906c4d20cefda3727f1d9a52736b321dfda9e595))
+
 ## [4.0.13](https://github.com/nrccua/eslint-config/compare/v4.0.12...v4.0.13) (2026-12-14)
 
 ### Bug Fixes
