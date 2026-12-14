@@ -10,21 +10,32 @@ updates:
           - '*'
         update-types:
           - 'patch'
+      # Keep major updates outside these groups so they get individual PRs.
       commitlint:
         patterns:
           - '@commitlint*'
+        update-types:
+          - 'minor'
       semantic-release:
         patterns:
           - '@semantic-release*'
           - 'semantic-release'
+        update-types:
+          - 'minor'
       typescript-eslint:
         patterns:
           - '@typescript-eslint*'
+        update-types:
+          - 'minor'
       types:
         patterns:
           - '@types/*'
+        update-types:
+          - 'minor'
       typescript:
         patterns:
           - 'typescript'
           - 'typescript-*'
           - 'ts-*'
+        update-types:
+          - 'minor'
