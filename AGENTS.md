@@ -8,7 +8,7 @@ part of the work.
 
 ## Before Editing
 
-- Use the Node version in `.nvmrc`; run `nvm use` before `npm` commands.
+- Use the Node version in `.nvmrc`; run `nvm use` before `pnpm` commands.
 - Inspect nearby config exports, examples, README guidance, package metadata,
   and generated publish output before changing an area.
 - Use `rg` to find related rules, config factories, examples, scripts, and docs.
@@ -39,16 +39,16 @@ part of the work.
 
 ## Commands
 
-- Install: `npm install`
-- Build package output: `npm run build`
-- Broad validation: `npm test`
-- JavaScript lint: `npm run test:lint:js`
-- TypeScript lint: `npm run test:lint:ts`
-- Nest example lint: `npm run test:lint:nest`
-- Markdown lint: `npm run test:lint:md`
-- Prettier check: `npm run test:prettier`
-- TypeScript config check: `npm run test:tsconfig`
-- Unit tests: `npm run test:unit`
+- Install: `pnpm install --frozen-lockfile`
+- Build package output: `pnpm run build`
+- Broad validation: `pnpm test`
+- JavaScript lint: `pnpm run test:lint:js`
+- TypeScript lint: `pnpm run test:lint:ts`
+- Nest example lint: `pnpm run test:lint:nest`
+- Markdown lint: `pnpm run test:lint:md`
+- Prettier check: `pnpm run test:prettier`
+- TypeScript config check: `pnpm run test:tsconfig`
+- Unit tests: `pnpm run test:unit`
 
 Prefer focused validation first, then broaden when shared rules, published
 exports, examples, package metadata, or release behavior changes.
@@ -84,7 +84,7 @@ exports, examples, package metadata, or release behavior changes.
 
 ## Public API And Published Output
 
-- Published files are built into `dist`; run `npm run build` when validating
+- Published files are built into `dist`; run `pnpm run build` when validating
   changes that affect package contents.
 - The package `main` points at the root config export, and documented consumers
   import additional published config files by path.
