@@ -79,35 +79,13 @@
     "*.{js,jsx,json,md,ts,tsx}": [
       "prettier --write"
     ],
-    "*.{js,jsx}": "npm run test:lint:js",
-    "*.{ts,tsx}": "npm run test:lint:ts",
-    "*.{md}": "npm run test:lint:md"
+    "*.{js,jsx}": "pnpm run test:lint:js",
+    "*.{ts,tsx}": "pnpm run test:lint:ts",
+    "*.{md}": "pnpm run test:lint:md"
   },
   "main": "index.js",
   "name": "@encoura/eslint-config",
-  "overrides": {
-    "eslint-config-airbnb": {
-      "eslint": "$eslint",
-      "eslint-plugin-react-hooks": "$eslint-plugin-react-hooks"
-    },
-    "eslint-config-airbnb-base": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-import": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-jsx-a11y": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-react": {
-      "eslint": "$eslint"
-    },
-    "rimraf": "^6.0.1",
-    "test-exclude": "^7.0.0",
-    "@eslint/config-array": {
-      "brace-expansion": "^5.0.12"
-    }
-  },
+  "packageManager": "pnpm@12.16.1",
   "peerDependencies": {
     "eslint": "^10.0.0"
   },
@@ -133,7 +111,7 @@
     "test:prettier": "prettier --check .",
     "test:tsconfig": "tsc --noEmit",
     "test:unit": "vitest run --environment jsdom",
-    "test:package": "npm run build && node --test tests/package.cjs",
+    "test:package": "pnpm run build && node --test tests/package.cjs",
     "build:compat": "node scripts/bundle-compat.cjs"
   },
   "version": "4.0.15"

@@ -70,7 +70,7 @@ v4's existing ESLint 10 flat-config requirements.
 Use Node 26 and run:
 
 ```sh
-npm ci --ignore-scripts
-AUDIT_PACKED_PACKAGE=1 npm test
-npm run build
+pnpm install --frozen-lockfile --ignore-scripts
+AUDIT_PACKED_PACKAGE=1 pnpm test
+pnpm run build
 ```
