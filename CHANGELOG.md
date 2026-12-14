@@ -1,3 +1,9 @@
+## [4.0.15](https://github.com/nrccua/eslint-config/compare/v4.0.14...v4.0.15) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump prettier from 3.9.9 to 3.10.2 ([#138](https://github.com/nrccua/eslint-config/issues/138)) ([63e29d9](https://github.com/nrccua/eslint-config/commit/63e29d9afd0baf1f7ff21f443877e848e2ff3cdc))
+
 ## [4.0.14](https://github.com/nrccua/eslint-config/compare/v4.0.13...v4.0.14) (2026-12-14)
 
 ### Bug Fixes
