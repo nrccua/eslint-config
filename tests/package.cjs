@@ -41,7 +41,8 @@ test('published factories install and lint with strict peer resolution', { timeo
   const cwd = mkdtempSync(path.join(tmpdir(), 'eslint-config-consumer-'));
   const run = (command, args) => execFileSync(command, args, { cwd, encoding: 'utf8', stdio: 'pipe' });
   try {
-    const packed = JSON.parse(run('npm', ['pack', path.resolve('dist'), '--json']));
+    // npm 11 prints an array from `pack --json`; npm 12 prints an object keyed by package name.
+    const [packed] = Object.values(JSON.parse(run('npm', ['pack', path.resolve('dist'), '--json'])));
     writeFileSync(path.join(cwd, 'package.json'), JSON.stringify({ private: true }));
     run('npm', [
       'install',
@@ -49,7 +50,7 @@ test('published factories install and lint with strict peer resolution', { timeo
       '--ignore-scripts',
       '--no-audit',
       '--no-fund',
-      `./${packed[0].filename}`,
+      `./${packed.filename}`,
       'eslint@^10.11.0',
       'typescript@~6.0.3',
     ]);
