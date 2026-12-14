@@ -1,3 +1,9 @@
+## [4.0.8](https://github.com/nrccua/eslint-config/compare/v4.0.7...v4.0.8) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-import-resolver-typescript from 4.4.5 to 4.4.6 in the patch group ([#131](https://github.com/nrccua/eslint-config/issues/131)) ([e53fdde](https://github.com/nrccua/eslint-config/commit/e53fddebc634e9b9877c5cbe2ea708230d6e2ae6))
+
 ## [4.0.7](https://github.com/nrccua/eslint-config/compare/v4.0.6...v4.0.7) (2026-12-14)
 
 ### Bug Fixes
