@@ -1,3 +1,10 @@
+## [4.0.4](https://github.com/nrccua/eslint-config/compare/v4.0.3...v4.0.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump the patch group with 4 updates ([#123](https://github.com/nrccua/eslint-config/issues/123)) ([7893e21](https://github.com/nrccua/eslint-config/commit/7893e219d2f10068844d05b0f88e9408cecbb3b5))
+
 ## [4.0.3](https://github.com/nrccua/eslint-config/compare/v4.0.2...v4.0.3) (2026-11-03)
 
 
