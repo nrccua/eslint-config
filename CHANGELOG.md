@@ -1,3 +1,9 @@
+## [4.0.10](https://github.com/nrccua/eslint-config/compare/v4.0.9...v4.0.10) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump the typescript-eslint group with 2 updates ([#133](https://github.com/nrccua/eslint-config/issues/133)) ([c5a6244](https://github.com/nrccua/eslint-config/commit/c5a6244c9e52f35e32a6c72b479a2811ae6bf617))
+
 ## [4.0.9](https://github.com/nrccua/eslint-config/compare/v4.0.8...v4.0.9) (2026-12-14)
 
 ### Bug Fixes
