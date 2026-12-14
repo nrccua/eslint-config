@@ -1,3 +1,9 @@
+## [4.0.13](https://github.com/nrccua/eslint-config/compare/v4.0.12...v4.0.13) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-config-prettier from 10.1.9 to 10.2.0 ([#141](https://github.com/nrccua/eslint-config/issues/141)) ([5ecfbe3](https://github.com/nrccua/eslint-config/commit/5ecfbe36b13a3680a8e38f42b42de87446eacfde))
+
 ## [4.0.12](https://github.com/nrccua/eslint-config/compare/v4.0.11...v4.0.12) (2026-12-14)
 
 ### Bug Fixes
