@@ -1,3 +1,9 @@
+## [4.0.11](https://github.com/nrccua/eslint-config/compare/v4.0.10...v4.0.11) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-plugin-mdx from 3.8.1 to 3.10.1 ([#136](https://github.com/nrccua/eslint-config/issues/136)) ([991c1cd](https://github.com/nrccua/eslint-config/commit/991c1cd852fd7032c680564d5d32cc921e905376))
+
 ## [4.0.10](https://github.com/nrccua/eslint-config/compare/v4.0.9...v4.0.10) (2026-12-14)
 
 ### Bug Fixes
