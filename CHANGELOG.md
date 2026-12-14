@@ -1,3 +1,9 @@
+## [4.0.12](https://github.com/nrccua/eslint-config/compare/v4.0.11...v4.0.12) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-plugin-regex from 1.10.0 to 1.11.0 ([#139](https://github.com/nrccua/eslint-config/issues/139)) ([af6f14d](https://github.com/nrccua/eslint-config/commit/af6f14d883287ae4f9bba1d8eb41b0d29d2817a5))
+
 ## [4.0.11](https://github.com/nrccua/eslint-config/compare/v4.0.10...v4.0.11) (2026-12-14)
 
 ### Bug Fixes
