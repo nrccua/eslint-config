@@ -1,3 +1,16 @@
+## [4.0.8](https://github.com/nrccua/eslint-config/compare/v4.0.7...v4.0.8) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-import-resolver-typescript from 4.4.5 to 4.4.6 in the patch group ([#131](https://github.com/nrccua/eslint-config/issues/131)) ([e53fdde](https://github.com/nrccua/eslint-config/commit/e53fddebc634e9b9877c5cbe2ea708230d6e2ae6))
+
+## [4.0.7](https://github.com/nrccua/eslint-config/compare/v4.0.6...v4.0.7) (2026-12-14)
+
+### Bug Fixes
+
+* **deps-dev:** bump js-yaml from 4.3.2 to 4.3.3 ([#129](https://github.com/nrccua/eslint-config/issues/129)) ([0c818f6](https://github.com/nrccua/eslint-config/commit/0c818f6b8114492a9243f11f1a7a8f481f98a11e))
+* **deps-dev:** bump the semantic-release group across 1 directory with 3 updates ([#125](https://github.com/nrccua/eslint-config/issues/125)) ([e6c4d1b](https://github.com/nrccua/eslint-config/commit/e6c4d1bf9a16b49923a73c7e4a3879563b940862))
+
 ## [4.0.6](https://github.com/nrccua/eslint-config/compare/v4.0.5...v4.0.6) (2026-12-14)
 
 
