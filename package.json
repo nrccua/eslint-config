@@ -96,13 +96,13 @@
     "url": "git+https://github.com/nrccua/eslint-config.git"
   },
   "scripts": {
-    "build": "pnpm run build:clean && pnpm run build:docs && pnpm run build:package_json && pnpm run build:src && pnpm run build:compat",
+    "build": "pnpm run --sequential '/^build:[^:]+$/'",
     "build:clean": "rimraf dist && mkdir dist",
     "build:docs": "cp -rf CHANGELOG.md LICENSE README.md UPGRADE-NOTES.md dist",
     "build:package_json": "clear-package-json package.json -o dist/package.json",
     "build:src": "cp -rf src/* dist",
     "prepare": "husky",
-    "test": "pnpm run test:lint:js && pnpm run test:lint:nest && pnpm run test:lint:ts && pnpm run test:lint:md && pnpm run test:prettier && pnpm run test:tsconfig && pnpm run test:unit && pnpm run test:package",
+    "test": "pnpm run --sequential '/^test:/'",
     "test:lint:js": "eslint --quiet \"**/*.{js,jsx}\"",
     "test:lint:nest": "eslint --ext .ts --quiet -c eslint.nest.config.js 'examples/Nest'",
     "test:lint:ts": "eslint --quiet --ignore-pattern '**/Nest/*' \"**/*.{ts,tsx}\"",
