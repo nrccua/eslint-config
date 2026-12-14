@@ -1,3 +1,33 @@
+## [4.0.13](https://github.com/nrccua/eslint-config/compare/v4.0.12...v4.0.13) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-config-prettier from 10.1.9 to 10.2.0 ([#141](https://github.com/nrccua/eslint-config/issues/141)) ([5ecfbe3](https://github.com/nrccua/eslint-config/commit/5ecfbe36b13a3680a8e38f42b42de87446eacfde))
+
+## [4.0.12](https://github.com/nrccua/eslint-config/compare/v4.0.11...v4.0.12) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-plugin-regex from 1.10.0 to 1.11.0 ([#139](https://github.com/nrccua/eslint-config/issues/139)) ([af6f14d](https://github.com/nrccua/eslint-config/commit/af6f14d883287ae4f9bba1d8eb41b0d29d2817a5))
+
+## [4.0.11](https://github.com/nrccua/eslint-config/compare/v4.0.10...v4.0.11) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump eslint-plugin-mdx from 3.8.1 to 3.10.1 ([#136](https://github.com/nrccua/eslint-config/issues/136)) ([991c1cd](https://github.com/nrccua/eslint-config/commit/991c1cd852fd7032c680564d5d32cc921e905376))
+
+## [4.0.10](https://github.com/nrccua/eslint-config/compare/v4.0.9...v4.0.10) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump the typescript-eslint group with 2 updates ([#133](https://github.com/nrccua/eslint-config/issues/133)) ([c5a6244](https://github.com/nrccua/eslint-config/commit/c5a6244c9e52f35e32a6c72b479a2811ae6bf617))
+
+## [4.0.9](https://github.com/nrccua/eslint-config/compare/v4.0.8...v4.0.9) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump the commitlint group with 2 updates ([#132](https://github.com/nrccua/eslint-config/issues/132)) ([3224130](https://github.com/nrccua/eslint-config/commit/3224130aec54ea50fbff3a4ea949f26df972d790))
+
 ## [4.0.8](https://github.com/nrccua/eslint-config/compare/v4.0.7...v4.0.8) (2026-12-14)
 
 ### Bug Fixes
