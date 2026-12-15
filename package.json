@@ -56,7 +56,6 @@
     "jsdom": "^29.1.1",
     "lint-staged": "^17.7.0",
     "markdownlint-cli": "^0.49.1",
-    "npm-run-all2": "^8.0.4",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "rimraf": "^6.0.1",
@@ -79,35 +78,13 @@
     "*.{js,jsx,json,md,ts,tsx}": [
       "prettier --write"
     ],
-    "*.{js,jsx}": "npm run test:lint:js",
-    "*.{ts,tsx}": "npm run test:lint:ts",
-    "*.{md}": "npm run test:lint:md"
+    "*.{js,jsx}": "pnpm run test:lint:js",
+    "*.{ts,tsx}": "pnpm run test:lint:ts",
+    "*.{md}": "pnpm run test:lint:md"
   },
   "main": "index.js",
   "name": "@encoura/eslint-config",
-  "overrides": {
-    "eslint-config-airbnb": {
-      "eslint": "$eslint",
-      "eslint-plugin-react-hooks": "$eslint-plugin-react-hooks"
-    },
-    "eslint-config-airbnb-base": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-import": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-jsx-a11y": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-react": {
-      "eslint": "$eslint"
-    },
-    "rimraf": "^6.0.1",
-    "test-exclude": "^7.0.0",
-    "@eslint/config-array": {
-      "brace-expansion": "^5.0.12"
-    }
-  },
+  "packageManager": "pnpm@12.16.1",
   "peerDependencies": {
     "eslint": "^10.0.0"
   },
@@ -119,13 +96,13 @@
     "url": "git+https://github.com/nrccua/eslint-config.git"
   },
   "scripts": {
-    "build": "npm-run-all2 build:*",
+    "build": "pnpm run --sequential '/^build:[^:]+$/'",
     "build:clean": "rimraf dist && mkdir dist",
     "build:docs": "cp -rf CHANGELOG.md LICENSE README.md UPGRADE-NOTES.md dist",
     "build:package_json": "clear-package-json package.json -o dist/package.json",
     "build:src": "cp -rf src/* dist",
     "prepare": "husky",
-    "test": "npm-run-all2 test:**",
+    "test": "pnpm run --sequential '/^test:/'",
     "test:lint:js": "eslint --quiet \"**/*.{js,jsx}\"",
     "test:lint:nest": "eslint --ext .ts --quiet -c eslint.nest.config.js 'examples/Nest'",
     "test:lint:ts": "eslint --quiet --ignore-pattern '**/Nest/*' \"**/*.{ts,tsx}\"",
@@ -133,8 +110,8 @@
     "test:prettier": "prettier --check .",
     "test:tsconfig": "tsc --noEmit",
     "test:unit": "vitest run --environment jsdom",
-    "test:package": "npm run build && node --test tests/package.cjs",
+    "test:package": "pnpm run build && node --test tests/package.cjs",
     "build:compat": "node scripts/bundle-compat.cjs"
   },
-  "version": "4.0.14"
+  "version": "4.0.15"
 }

@@ -64,8 +64,9 @@ packed artifact with strict peers, compare complete rule inventories, and
 verify that bundled implementation files match the installed originals.
 
 Bundled dependencies are fixed by this package's lockfile. Their updates require
-a new package build and release. Use `npm ci` before release builds. Remove each
-compatibility patch when its upstream package supports these peer versions.
+a new package build and release. Before release builds, install dependencies
+with `pnpm install --frozen-lockfile`. Remove each compatibility patch when its
+upstream package supports these peer versions.
 
 ```js
 const createConfig = require('@encoura/eslint-config');
@@ -183,20 +184,20 @@ changes, consumer migration steps, and validation commands.
 
 ## Local Development
 
-### npm Scripts
+Use the Node version in `.nvmrc` and the pnpm version pinned in
+`package.json`. Run `pnpm install --frozen-lockfile` to install dependencies.
 
-There are several npm scripts at your disposal during local development.
-Here are some of the more important ones:
+### pnpm Scripts
 
-| Script                | Description                                              |
-| :-------------------- | :------------------------------------------------------- |
-| npm test              | Run all validation checks.                               |
-| npm run test:lint:js  | Lint JavaScript files with the shared ESLint config.     |
-| npm run test:lint:ts  | Lint TypeScript files with the shared ESLint config.     |
-| npm run test:lint:md  | Lint Markdown files with the shared MarkdownLint config. |
-| npm run test:prettier | Check formatting with Prettier.                          |
-| npm run test:tsconfig | Validate the shared TypeScript config.                   |
-| npm run test:unit     | Run unit tests for the exported config factories.        |
+| Script                 | Description                                              |
+| :--------------------- | :------------------------------------------------------- |
+| pnpm test              | Run all validation checks.                               |
+| pnpm run test:lint:js  | Lint JavaScript files with the shared ESLint config.     |
+| pnpm run test:lint:ts  | Lint TypeScript files with the shared ESLint config.     |
+| pnpm run test:lint:md  | Lint Markdown files with the shared MarkdownLint config. |
+| pnpm run test:prettier | Check formatting with Prettier.                          |
+| pnpm run test:tsconfig | Validate the shared TypeScript config.                   |
+| pnpm run test:unit     | Run unit tests for the exported config factories.        |
 
 ### Release Process
 

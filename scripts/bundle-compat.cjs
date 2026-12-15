@@ -14,7 +14,7 @@ function resolvePackage(name, from) {
   return undefined;
 }
 
-// Copy the locked production dependency closure, retaining npm's directory
+// Copy the locked production dependency closure, retaining the hoisted directory
 // layout, original implementations, and licenses. Peer dependencies continue
 // to be provided by the consuming project and this config's other dependencies.
 function bundle(directory) {
@@ -35,14 +35,16 @@ function bundle(directory) {
     const dependency = resolvePackage(name, directory);
     if (dependency) bundle(dependency);
     else if (!Object.hasOwn(manifest.optionalDependencies ?? {}, name)) {
-      throw new Error(`Missing dependency ${name} required by ${manifest.name}; run npm ci first`);
+      throw new Error(
+        `Missing dependency ${name} required by ${manifest.name}; run pnpm install --frozen-lockfile first`,
+      );
     }
   }
 }
 
 for (const name of compatibilityPackages) {
   const directory = resolvePackage(name, root);
-  if (!directory) throw new Error(`Missing ${name}; run npm ci first`);
+  if (!directory) throw new Error(`Missing ${name}; run pnpm install --frozen-lockfile first`);
   bundle(directory);
   const file = path.join(root, 'dist', 'node_modules', name, 'package.json');
   const dependency = JSON.parse(readFileSync(file, 'utf8'));
@@ -53,8 +55,7 @@ for (const name of compatibilityPackages) {
   writeFileSync(file, `${JSON.stringify(dependency, null, 2)}\n`);
 }
 
-// Bundles belong only in the artifact: adding them to the development manifest
-// causes npm ci to misresolve the overridden legacy peer dependencies.
+// Bundles belong only in the published artifact, not the development manifest.
 const outputManifestPath = path.join(root, 'dist', 'package.json');
 const outputManifest = JSON.parse(readFileSync(outputManifestPath, 'utf8'));
 outputManifest.bundleDependencies = compatibilityPackages;
