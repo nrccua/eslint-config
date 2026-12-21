@@ -64,6 +64,9 @@
     "typescript": "^5.8.3",
     "vitest": "^5.1.2"
   },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "homepage": "https://github.com/nrccua/eslint-config#readme",
   "keywords": [
     "commitlint",
