@@ -5,6 +5,7 @@ overrides:
   'rimraf': '^6.0.1'
   'test-exclude': '^7.0.0'
   '@eslint/config-array>brace-expansion': '^5.0.12'
+  'micromark-extension-math>katex': '^0.18.2'
 
 # The published artifact patches these legacy peer ranges separately.
 peerDependencyRules:

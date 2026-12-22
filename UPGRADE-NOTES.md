@@ -1,5 +1,14 @@
 # Breaking changes and compatibility
 
+## Supported Node versions
+
+The package now declares `engines.node` as `^22.22.2 || ^24.15.0 || >=26.0.0`.
+The patched MDX lint dependency chain (`eslint-plugin-mdx` 3.10.2 and
+`unified-engine` 12) requires those Node releases, and CommitLint already
+required Node 22.12 or newer. Projects on Node 20, or on Node 22 or 24 releases
+below those minimums, should upgrade Node before upgrading this package.
+Installs with `engine-strict` enabled fail on unsupported Node versions.
+
 ## MarkdownLint tooling
 
 The CLI upgrade crosses a pre-1.0 minor boundary and must be treated as a
