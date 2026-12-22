@@ -1,3 +1,9 @@
+## [4.0.16](https://github.com/nrccua/eslint-config/compare/v4.0.15...v4.0.16) (2026-12-22)
+
+### Bug Fixes
+
+* update dependencies to patched versions ([#152](https://github.com/nrccua/eslint-config/issues/152)) ([e394f1f](https://github.com/nrccua/eslint-config/commit/e394f1f40b683d7f978afe2e7748f3398a321b3e))
+
 ## [4.0.15](https://github.com/nrccua/eslint-config/compare/v4.0.14...v4.0.15) (2026-12-14)
 
 ### Bug Fixes
