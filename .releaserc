@@ -12,7 +12,7 @@
     [
       "@semantic-release/exec",
       {
-        "prepareCmd": "pnpm version ${nextRelease.version} --no-commit-hooks --no-git-tag-version"
+        "prepareCmd": "npm pkg set version=${nextRelease.version}"
       }
     ],
     [
